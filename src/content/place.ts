@@ -4,8 +4,8 @@ export const installations = {
   museum: {
     title: { sq: "Muzeu Emocional", en: "The Emotional Museum" },
     text: {
-      sq: "Një strukturë për atë që s’mbahet në vitrinë: ndjenja, humbje, dhe ajo që mbetet pasi ngjarja ka kaluar.",
-      en: "A structure for what a vitrine cannot hold: feeling, loss, and what remains after the event has passed.",
+      sq: "Një botë e krijuar për të krijuar. Brenda Muzeut Emocional, artistët mund të krijojnë vepra të reja mbi një skenografi permanente.",
+      en: "A world created for creating. Inside the Emotional Museum, artists can create new works on a permanent scenography.",
     },
   },
   houses: {
@@ -18,15 +18,15 @@ export const installations = {
   aquarium: {
     title: { sq: "Akuariumi i Kujtesës", en: "The Aquarium of Memory" },
     text: {
-      sq: "Një instalacion i përhershëm i hapur në mbrëmjen e Genesis, ku kujtesa mbahet si diçka që shihet përmes ujit.",
-      en: "A permanent installation opened on the Genesis night, where memory is held as something seen through water.",
+      sq: "Akuariumi i kujtesës, ase “Fijet e trunit të babës tem pak para harresës së madhe”.",
+      en: "The Aquarium of Memory, or “The Threads of My Father’s Brain Shortly Before the Great Forgetting”.",
     },
   },
   earthquake: {
     title: { sq: "Arra që pret tërmetin", en: "The Nut Awaiting the Earthquake" },
     text: {
-      sq: "Një vepër e qëndrueshme në hapësirë, e krijuar për SERPENTINE dhe e pranishme që nga hapja.",
-      en: "A lasting work in the space, made for SERPENTINE and present since the opening.",
+      sq: "Një shtëpi pezull, instalacion i krijuar brenda botës së Muzeut Emocional.",
+      en: "A suspended house, an installation created within the world of the Emotional Museum.",
     },
   },
   overture: {
@@ -35,8 +35,8 @@ export const installations = {
       en: "Overture — From Ashes to Sound",
     },
     text: {
-      sq: "Instalacion zanor. Në hapje u aktivizua me Shkollën e Muzikës ROSETTE, dhe muzika u bë pjesë e ecjes nëpër vend.",
-      en: "A sound installation. At the opening it was brought to life with the ROSETTE School of Music, and music became part of the walk through the place.",
+      sq: "Lisat e thatë me kutitë rezonante. Rrugica drejt skenës është instalacion permanent në Serpentine dhe do të përdoret edhe për koncerte artistike.",
+      en: "The dry oaks with the resonant boxes. The path toward the stage is a permanent installation at Serpentine and will also be used for artistic concerts.",
     },
   },
 } satisfies Record<string, { title: Localized; text: Localized }>;

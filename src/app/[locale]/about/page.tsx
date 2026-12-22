@@ -34,8 +34,12 @@ export default async function AboutPage({
         <p className="lede">{copy.about.lede}</p>
       </header>
       <Still
-        src="/images/forest.jpg"
-        alt={locale === "sq" ? "Dritë mes pemëve" : "Light through trees"}
+        src="/images/original/uvertura-rrugica.jpg"
+        alt={
+          locale === "sq"
+            ? "Rrugica e tingullit me kutitë rezonante përgjatë lisave"
+            : "The path of sound, with resonant boxes along the oaks"
+        }
         priority
         sizes="100vw"
       />

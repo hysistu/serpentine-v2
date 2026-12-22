@@ -44,8 +44,12 @@ export default async function HomePage({
       <section className="hero">
         <div className="hero-media">
           <Still
-            src="/images/night.jpg"
-            alt={locale === "sq" ? "Nata mbi vendin e SERPENTINE" : "Night over the SERPENTINE grounds"}
+            src="/images/original/skulpture-nate.jpg"
+            alt={
+              locale === "sq"
+                ? "Skulptura rrethore me tela, e ndriçuar natën në SERPENTINE"
+                : "The circular sculpture with strings, lit at night at SERPENTINE"
+            }
             priority
             sizes="100vw"
           />
@@ -131,8 +135,12 @@ export default async function HomePage({
           </div>
           <div className="split">
             <Still
-              src="/images/hero.jpg"
-              alt={locale === "sq" ? "Kodra në dritën e mëngjesit" : "Hills in morning light"}
+              src="/images/original/muzeu-kasolle.jpg"
+              alt={
+                locale === "sq"
+                  ? "Kasolle e vogël prej druri dhe skulpturë-instrument në Muzeun Emocional"
+                  : "A small wooden hut and a sculpture-instrument in the Emotional Museum"
+              }
               sizes="(min-width: 900px) 55vw, 100vw"
             />
             <div>

@@ -1,24 +1,36 @@
 import type { Project } from "./types";
 
 const forest = {
-  src: "/images/forest.jpg",
-  alt: { sq: "Dritë mes pemëve", en: "Light through trees" },
+  src: "/images/original/uvertura-lisat-e-djegur.jpg",
+  alt: { sq: "Lisat e djegur pranë murit prej guri", en: "The burned oaks beside the stone wall" },
 };
 const theatre = {
-  src: "/images/theatre.jpg",
-  alt: { sq: "Silueta në skenë para perdes së kuqe", en: "Silhouettes on stage in front of a red curtain" },
+  src: "/images/original/uvertura-muzikantet.jpg",
+  alt: {
+    sq: "Muzikantët në rrugicën e Uverturës, pranë kutive rezonante",
+    en: "Musicians on the Overture path, beside the resonant boxes",
+  },
 };
 const stage = {
-  src: "/images/stage.jpg",
-  alt: { sq: "Publik përballë dritave të skenës", en: "An audience facing stage lights" },
+  src: "/images/original/uvertura-rrugica.jpg",
+  alt: {
+    sq: "Rrugica e tingullit me kutitë rezonante përgjatë lisave",
+    en: "The path of sound, with resonant boxes along the oaks",
+  },
 };
 const hills = {
-  src: "/images/hero.jpg",
-  alt: { sq: "Kodra në dritën e mëngjesit", en: "Hills in morning light" },
+  src: "/images/original/muzeu-kasolle.jpg",
+  alt: {
+    sq: "Kasolle e vogël prej druri dhe skulpturë-instrument në Muzeun Emocional",
+    en: "A small wooden hut and a sculpture-instrument in the Emotional Museum",
+  },
 };
 const stone = {
-  src: "/images/stone.jpg",
-  alt: { sq: "Ndërtesa prej guri pranë ujit", en: "Stone buildings by the water" },
+  src: "/images/original/muzeu-instrumenti-brenda.jpg",
+  alt: {
+    sq: "Instrument prej druri brenda kasolles së Muzeut Emocional",
+    en: "A wooden instrument inside a hut in the Emotional Museum",
+  },
 };
 
 export const projects: Project[] = [
@@ -29,6 +41,24 @@ export const projects: Project[] = [
     chapter: "genesis",
     status: "completed",
     cover: theatre,
+    archivePhotos: [
+      theatre,
+      stage,
+      {
+        src: "/images/original/uvertura-rrugica-vjeshte.jpg",
+        alt: {
+          sq: "Rrugica drejt skenës, me kutitë rezonante të vendosura mbi lisat e djegur",
+          en: "The path toward the stage, with resonant boxes mounted on the burned oaks",
+        },
+      },
+      {
+        src: "/images/original/uvertura-detaji-kutive.jpg",
+        alt: {
+          sq: "Detaj i kutive rezonante dhe telave muzikorë përgjatë rrugicës",
+          en: "Detail of the resonant boxes and musical strings along the path",
+        },
+      },
+    ],
     summary: {
       sq: "Një baba dhe i biri në një rrugë që kthehet papritur. Shfaqja e hapjes së Genesis, shkruar nga Arta Arifi dhe drejtuar nga Ilirjana Arifi.",
       en: "A father and son on a road that turns without warning. The opening performance of Genesis, written by Arta Arifi and directed by Ilirjana Arifi.",
@@ -132,6 +162,24 @@ export const projects: Project[] = [
     chapter: "genesis",
     status: "ongoing",
     cover: stage,
+    archivePhotos: [
+      stage,
+      {
+        src: "/images/original/uvertura-kutia-rezonante.jpg",
+        alt: {
+          sq: "Kuti rezonante e montuar në një lis, përballë murit prej guri",
+          en: "A resonant box mounted on an oak, against the stone wall",
+        },
+      },
+      hills,
+      {
+        src: "/images/original/skulpture-rrethore.jpg",
+        alt: {
+          sq: "Skulpturë rrethore prej druri me tela muzikorë, e mbështetur në trung",
+          en: "A circular wooden sculpture with musical strings, resting on a trunk",
+        },
+      },
+    ],
     summary: {
       sq: "Kapitulli i plotë i hapësirës: hapja, instalacionet e përhershme, muzika, dhe rezidencat që vazhdojnë.",
       en: "The space’s full chapter: the opening, the permanent installations, the music, and the residencies that continue.",
@@ -201,6 +249,32 @@ export const projects: Project[] = [
     chapter: "prologue",
     status: "completed",
     cover: forest,
+    archivePhotos: [
+      forest,
+      hills,
+      stone,
+      {
+        src: "/images/original/skulpture-kornize.jpg",
+        alt: {
+          sq: "Skulpturë-instrument prej druri me tela muzikorë, e vendosur mes degëve",
+          en: "A wooden sculpture-instrument with musical strings, set among branches",
+        },
+      },
+      {
+        src: "/images/original/skulpture-figure-2.jpg",
+        alt: {
+          sq: "Skulpturë-instrument prej druri, guri dhe telash muzikorë",
+          en: "A sculpture-instrument made of wood, stone, and musical strings",
+        },
+      },
+      {
+        src: "/images/original/skulpture-nate.jpg",
+        alt: {
+          sq: "Skulptura rrethore me tela, e ndriçuar natën",
+          en: "The circular sculpture with strings, lit at night",
+        },
+      },
+    ],
     summary: {
       sq: "Kapitulli i parë i SERPENTINE: një performance që e hapi hapësirën, para programit të plotë.",
       en: "The first chapter of SERPENTINE: a performance that opened the space, before the full programme.",
